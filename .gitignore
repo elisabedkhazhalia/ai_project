@@ -7,3 +7,6 @@ app/build/
 __pycache__/
 mlruns/
 .mlflow/
+mlflow.db
+mlruns/
+.mlflow/
